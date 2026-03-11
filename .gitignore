@@ -1,0 +1,9 @@
+# 動画ファイル（サイズが大きいため除外）
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
